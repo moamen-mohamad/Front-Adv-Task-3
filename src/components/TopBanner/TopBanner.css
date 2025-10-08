@@ -1,0 +1,446 @@
+.top-banner {
+    height: 58px;
+    margin: 0 50px 14px 50px;
+    border: 2px solid rgba(38, 38, 38, 1);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255, 222, 204, 1);
+    position: relative;
+    overflow: hidden;
+
+    p {
+        font-family: Outfit;
+        font-weight: 500;
+        font-size: 20px;
+    }
+
+    .left-abstract-design {
+        opacity: 0.5;
+
+        .square-left-1 {
+            position: absolute;
+            width: 56px;
+            height: 56px;
+            top: -19px;
+            left: -9px;
+            background: rgba(255, 158, 102, 1);
+        }
+
+        .square-left-2 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: -19px;
+            left: 47px;
+            border-bottom-right-radius: 56px;
+            background: rgba(255, 158, 102, 1);
+        }
+
+        .square-left-3 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: -19px;
+            left: 103px;
+            border-bottom-left-radius: 56px;
+            background: rgba(255, 158, 102, 1);
+        }
+
+        .square-left-4 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: -19px;
+            left: 159px;
+            rotate: -90deg;
+            background: linear-gradient(180deg, #FF9E66 0%, rgba(255, 158, 102, 0) 100%);
+        }
+
+        .square-left-5 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: 37px;
+            left: 103px;
+            border-top-left-radius: 56px;
+            background: rgba(255, 190, 153, 1);
+
+        }
+
+        .square-left-6 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: 37px;
+            left: 159px;
+            rotate: 90deg;
+            background: linear-gradient(180deg, rgba(255, 190, 153, 0) 0%, #FFBE99 100%);
+
+        }
+    }
+
+    .circle-left {
+        width: 72px;
+        height: 72px;
+        opacity: 0.9;
+        position: absolute;
+        top: -27.41px;
+        left: 27vw;
+    }
+
+    .circle-right {
+        width: 40px;
+        height: 40px;
+        opacity: 0.9;
+        position: absolute;
+        top: 29px;
+        right: 29vw;
+    }
+
+    .right-abstract-design {
+        opacity: 0.5;
+
+        .square-right-1 {
+            position: absolute;
+            width: 56px;
+            height: 56px;
+            rotate: -90deg;
+            top: -19px;
+            right: 0;
+
+            background: rgba(255, 158, 102, 1);
+        }
+
+        .square-right-2 {
+            position: absolute;
+            width: 56px;
+            height: 56px;
+            top: -19px;
+            right: 56px;
+            border-bottom-left-radius: 56px;
+            background: rgba(255, 158, 102, 1);
+        }
+
+        .square-right-3 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: -19px;
+            right: 112px;
+            border-bottom-right-radius: 56px;
+            background: rgba(255, 158, 102, 1);
+        }
+
+
+        .square-right-4 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: -19px;
+            right: 168px;
+            background: linear-gradient(270deg, #FF9E66 0%, rgba(255, 158, 102, 0) 100%);
+        }
+
+
+        .square-right-5 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: 37px;
+            right: 112px;
+            border-top-right-radius: 50%;
+            background: rgba(255, 190, 153, 1);
+        }
+
+
+        .square-right-6 {
+            width: 56px;
+            height: 56px;
+            position: absolute;
+            top: 37px;
+            right: 168px;
+            rotate: -90deg;
+            background: linear-gradient(180deg, rgba(255, 190, 153, 0) 0%, #FFBE99 100%);
+        }
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .top-banner {
+        height: 48px;
+        margin: 0 50px 14px 50px;
+        border-radius: 6px;
+
+        p {
+            font-family: Outfit;
+            font-size: 16px;
+        }
+
+        .arrow {
+            width: 14px;
+        }
+
+        .left-abstract-design {
+            opacity: 0.5;
+
+            .square-left-1 {
+                width: 45px;
+                height: 45px;
+                top: 0px;
+                left: -9px;
+            }
+
+            .square-left-2 {
+                width: 45px;
+                height: 45px;
+                top: 0px;
+                left: 36px;
+                border-bottom-right-radius: 45px;
+            }
+
+            .square-left-3 {
+                width: 45px;
+                height: 45px;
+                top: 0px;
+                left: 81px;
+                border-bottom-left-radius: 45px;
+            }
+
+            .square-left-4 {
+                width: 45px;
+                height: 45px;
+                top: 0;
+                left: 126px;
+            }
+
+            .square-left-5,
+            .square-left-6 {
+                display: none;
+            }
+        }
+
+        .circle-left {
+            width: 50px;
+            height: 50px;
+            top: -25px;
+            left: 20vw;
+        }
+
+        .circle-right {
+            width: 32px;
+            height: 32px;
+            top: 26px;
+            right: 22vw;
+        }
+
+        .right-abstract-design {
+            opacity: 0.5;
+
+            .square-right-1 {
+                width: 45px;
+                height: 45px;
+                top: 0;
+            }
+
+            .square-right-2 {
+                width: 45px;
+                height: 45px;
+                top: 0;
+                right: 45px;
+                border-bottom-left-radius: 45px;
+            }
+
+            .square-right-3 {
+                width: 45px;
+                height: 45px;
+                top: 0;
+                right: 90px;
+                border-bottom-right-radius: 45px;
+            }
+
+
+            .square-right-4 {
+                width: 45px;
+                height: 45px;
+                top: 0px;
+                right: 135px;
+            }
+
+
+            .square-right-5,
+            .square-right-6 {
+                display: none;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+
+    /* Don't Froget The Top Banner After Two Days*/
+
+    .top-banner {
+        height: 45px;
+        margin: 0 16px 14px 16px;
+        gap: 10px;
+        position: relative;
+        overflow: hidden;
+
+        p {
+            font-size: 14px;
+        }
+
+        .left-abstract-design {
+
+            .square-left-1 {
+                position: absolute;
+                width: 56px;
+                height: 56px;
+                top: -19px;
+                left: -9px;
+                background: rgba(255, 158, 102, 1);
+            }
+
+            .square-left-2 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: -19px;
+                left: 47px;
+                border-bottom-right-radius: 56px;
+                background: rgba(255, 158, 102, 1);
+            }
+
+            .square-left-3 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: -19px;
+                left: 103px;
+                border-bottom-left-radius: 56px;
+                background: rgba(255, 158, 102, 1);
+            }
+
+            .square-left-4 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: -19px;
+                left: 159px;
+                rotate: -90deg;
+                background: linear-gradient(180deg, #FF9E66 0%, rgba(255, 158, 102, 0) 100%);
+            }
+
+            .square-left-5 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: 37px;
+                left: 103px;
+                border-top-left-radius: 56px;
+                background: rgba(255, 190, 153, 1);
+
+            }
+
+            .square-left-6 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: 37px;
+                left: 159px;
+                rotate: 90deg;
+                background: linear-gradient(180deg, rgba(255, 190, 153, 0) 0%, #FFBE99 100%);
+
+            }
+        }
+
+        .circle-left {
+            width: 32;
+            height: 72px;
+            opacity: 0.9;
+            position: absolute;
+            top: -23px;
+            left: 4px;
+        }
+
+        .circle-right {
+            width: 40px;
+            height: 40px;
+            opacity: 0.9;
+            position: absolute;
+            top: -26;
+            right: -18px;
+        }
+
+        .right-abstract-design {
+            opacity: 0.5;
+
+            .square-right-1 {
+                position: absolute;
+                width: 56px;
+                height: 56px;
+                rotate: -90deg;
+                top: -19px;
+                right: 0;
+
+                background: rgba(255, 158, 102, 1);
+            }
+
+            .square-right-2 {
+                position: absolute;
+                width: 56px;
+                height: 56px;
+                top: -19px;
+                right: 56px;
+                border-bottom-left-radius: 56px;
+                background: rgba(255, 158, 102, 1);
+            }
+
+            .square-right-3 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: -19px;
+                right: 112px;
+                border-bottom-right-radius: 56px;
+                background: rgba(255, 158, 102, 1);
+            }
+
+
+            .square-right-4 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: -19px;
+                right: 168px;
+                background: linear-gradient(270deg, #FF9E66 0%, rgba(255, 158, 102, 0) 100%);
+            }
+
+
+            .square-right-5 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: 37px;
+                right: 112px;
+                border-top-right-radius: 50%;
+                background: rgba(255, 190, 153, 1);
+            }
+
+
+            .square-right-6 {
+                width: 56px;
+                height: 56px;
+                position: absolute;
+                top: 37px;
+                right: 168px;
+                rotate: -90deg;
+                background: linear-gradient(180deg, rgba(255, 190, 153, 0) 0%, #FFBE99 100%);
+            }
+        }
+    }
+
+}

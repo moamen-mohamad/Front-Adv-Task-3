@@ -1,0 +1,16 @@
+.header-content {
+  padding-top: 18px;
+  background: hsl(23, 100%, 95%);
+}
+
+@media screen and (max-width: 1440px) {
+  .header-content {
+    padding-top: 16px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .header-content {
+    padding-top: 40px;
+  }
+}

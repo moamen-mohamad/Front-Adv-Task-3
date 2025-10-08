@@ -1,0 +1,301 @@
+.footer-container {
+    padding: 100px 113px 40px 113px;
+    border-radius: 12px;
+    border: 2px solid #262626;
+    background: #FFFFFF;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+
+    .footer-section-1 {
+        padding-bottom: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 80px;
+
+        .footer-intro {
+            p {
+                max-width: 519px;
+                padding: 20px 0 50px 0;
+                font-weight: 500;
+                font-size: 20px;
+                color: #4C4C4D;
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+
+                li {
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 10px;
+
+                    img {
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 6px;
+                        padding: 8px;
+                        background: #FFF5F0;
+                        border: 2px solid #262626;
+                    }
+
+                    a {
+                        text-decoration: none;
+                        font-weight: 500;
+                        font-size: 20px;
+                        line-height: 150%;
+                        color: #262626;
+                    }
+                }
+            }
+        }
+
+        .footer-section {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            h4 {
+                font-weight: 600;
+                font-size: 20px;
+                color: #262626;
+            }
+
+            ul {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+
+                li {
+                    a {
+                        text-decoration: none;
+                        font-weight: 500;
+                        font-size: 20px;
+                        color: #333333;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-section-2 {
+        padding: 30px 0;
+        border-top: 2px solid #262626;
+        border-bottom: 2px solid #262626;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 16px;
+
+            li {
+                a {
+                    text-decoration: none;
+                    font-weight: 500;
+                    font-size: 18px;
+                    color: #333333;
+                }
+            }
+
+            li:nth-child(2) a {
+                padding: 0 16px;
+                border-left: 2px solid #262626;
+                border-right: 2px solid #262626;
+            }
+        }
+
+        .socila-media {
+            display: flex;
+            gap: 14px;
+
+            img {
+                width: 56px;
+                height: 56px;
+                border-radius: 8px;
+                padding: 16px;
+                background: #FFDECC;
+                border: 2px solid #262626;
+            }
+        }
+    }
+
+    .footer-section-3 {
+        padding-top: 30px;
+
+        p {
+            font-weight: 500;
+            font-size: 18px;
+            text-align: center;
+            color: #656567;
+        }
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .footer-container {
+        padding: 80px 80px 40px 80px;
+
+        .footer-section-1 {
+            padding-bottom: 40px;
+
+            .footer-intro {
+                .logo {
+                    width: 182px;
+                }
+
+                p {
+                    max-width: 393px;
+                    padding: 16px 0 40px 0;
+                    font-size: 16px;
+                }
+
+                ul {
+                    gap: 20px;
+
+                    li {
+                        gap: 8px;
+
+                        img {
+                            width: 32px;
+                            height: 32px;
+                            border-radius: 4px;
+                            padding: 6px;
+                        }
+
+                        a {
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+
+            .footer-section {
+                gap: 20px;
+
+                h4 {
+                    font-size: 16px;
+                }
+
+                ul {
+
+                    li {
+                        a {
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer-section-2 {
+            padding: 20px 0;
+
+            ul {
+                gap: 10px;
+
+                li {
+                    a {
+                        font-size: 16px;
+                    }
+                }
+
+                li:nth-child(2) a {
+                    padding: 0 10px;
+                }
+            }
+
+            .socila-media {
+                img {
+                    width: 48px;
+                    height: 48px;
+                    border-radius: 6px;
+                    padding: 14px;
+                }
+            }
+        }
+
+        .footer-section-3 {
+            padding-top: 30px;
+
+            p {
+                font-size: 16px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+    .footer-container {
+        padding: 60px 30px 30px 30px;
+        box-shadow: 6px 6px 0px 1px #1E1E1E;
+
+        .footer-section-1 {
+            padding-bottom: 30px;
+            flex-direction: column;
+            gap: 40px;
+
+            .footer-intro {
+                display: flex;
+                flex-direction: column;
+
+                .logo {
+                    align-self: center;
+                }
+
+                p {
+                    width: 100%;
+                    padding: 16px 0 40px 0;
+                    font-size: 16px;
+                    text-align: center;
+                }
+            }
+        }
+
+        .footer-section-2 {
+            padding: 16px 0;
+            flex-direction: column;
+            gap: 20px;
+            ul {
+                gap: 6px;
+
+                li {
+                    a {
+                        font-size: 14px;
+                    }
+                }
+
+                li:nth-child(2) a {
+                    padding: 0 6px;
+                }
+            }
+
+            .socila-media {
+                gap: 10px;
+
+                img {
+                    width: 44px;
+                    height: 44px;
+                    padding: 12px;
+                }
+            }
+        }
+
+        .footer-section-3 {
+            padding-top: 16px;
+
+            p {
+                font-weight: 500;
+                font-size: 18px;
+                text-align: center;
+                color: #656567;
+            }
+        }
+    }
+}

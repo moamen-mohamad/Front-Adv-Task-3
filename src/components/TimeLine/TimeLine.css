@@ -1,0 +1,70 @@
+.time-line {
+    padding: 150px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    display: flex;
+
+    .vertical-line {
+        position: relative;
+        left: 15px;
+        padding: 64px 0 70px 0;
+
+        .line-orange {
+            padding: 0 6px;
+            background-color: #FFBE99;
+            width: max-content;
+            height: 100%;
+
+            .line-black {
+                width: 2px;
+                height: 100%;
+                background-color: #000000;
+            }
+        }
+    }
+
+    .time-line-items {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+
+    }
+}
+
+@media screen and (max-width:1440px) {
+
+
+    .time-line {
+        padding: 100px;
+        box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+        .vertical-line {
+            left: 15px;
+            padding: 70px 0 70px 0;
+        }
+
+        .time-line-items {
+            gap: 80px;
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+
+    .time-line {
+        padding: 50px 20px 50px 10px;
+        box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+        .vertical-line {
+            left: 9px;
+            padding: 55px 0 270px 0;
+        }
+
+        .time-line-items {
+            gap: 50px;
+        }
+    }
+}

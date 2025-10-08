@@ -1,0 +1,23 @@
+.gallery-container {
+    margin-top: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 300px;
+}
+
+@media screen and (max-width:1440px) {
+    .gallery-container {
+        margin-top: 240px;
+        gap: 240px;
+    }
+
+}
+
+@media screen and (max-width:992px) {
+    .gallery-container {
+        margin-top: 100;
+        gap: 197px;
+    }
+
+}

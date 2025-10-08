@@ -1,0 +1,21 @@
+.FAQCards {
+    margin: 0 auto;
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+@media screen and (max-width:1440px) {
+    .FAQCards {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width:992px) {
+    .FAQCards {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+}

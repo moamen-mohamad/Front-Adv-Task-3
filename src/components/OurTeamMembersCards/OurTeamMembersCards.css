@@ -1,0 +1,17 @@
+.our-team-members-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+@media screen and (max-width: 1440px) {
+    .our-team-members-cards {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .our-team-members-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

@@ -1,0 +1,167 @@
+.our-pages-cards {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+
+    .our-pages-card {
+        padding: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 80px;
+        border-radius: 12px;
+        background: #FFFFFF;
+        border: 2px solid #262626;
+        box-shadow: 6px 6px 0px 2px #1E1E1E;
+
+        .content {
+            h3 {
+                font-family: Raleway;
+                font-weight: 700;
+                font-size: 48px;
+                color: #1A1A1A;
+                padding-bottom: 30px;
+            }
+
+            .lines {
+                display: grid;
+                grid-template-columns: repeat(6, 1fr);
+                gap: 10px;
+                position: relative;
+
+                .line-orange {
+                    padding: 6px 6px 6px 0;
+                    background: #FFBE99;
+
+                    .line-black {
+                        border: 2px solid #000000;
+
+                    }
+                }
+
+                .circle {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 20px;
+                    background: #FFFFFF;
+                    border: 2px solid #262626;
+                    position: absolute;
+                }
+
+                .circle-1 {
+                    left: -10px;
+                    top: -2px;
+                }
+
+                .circle-2 {
+                    right: -10px;
+                    top: -2px;
+                }
+            }
+
+            p {
+                padding-top: 50px;
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 150%;
+                color: #4C4C4D;
+            }
+        }
+
+        .learn-more-button {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #333333;
+            background: #FFDECC;
+            border-radius: 10px;
+            padding-top: 18px;
+            padding-bottom: 18px;
+            border: 2px solid #262626;
+            box-shadow: 4px 4px 0px 2px #1E1E1E;
+            font-weight: 500;
+            font-size: 20px;
+
+            img {
+                width: 18px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .our-pages-cards {
+        gap: 40px;
+
+        .our-pages-card {
+            padding: 60px;
+            gap: 60px;
+            border-radius: 10px;
+            box-shadow: 4px 4px 0px 2px #1E1E1E;
+
+            .content {
+                h3 {
+                    font-size: 34px;
+                    padding-bottom: 24px;
+                }
+
+                p {
+                    padding-top: 40px;
+                    font-size: 16px;
+                }
+            }
+
+            .learn-more-button {
+                border-radius: 8px;
+                box-shadow: 2px 2px 0px 2px #1E1E1E;
+                font-size: 18px;
+
+                img {
+                    width: 14.4px;
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width:992px) {
+    .our-pages-cards {
+        width: 100%;
+        grid-template-columns: repeat(1, 1fr);
+
+        .our-pages-card {
+            width: 100%;
+            padding: 40px;
+            gap: 40px;
+            box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+            .content {
+                h3 {
+                    font-size: 28px;
+                    padding-bottom: 20px;
+                }
+
+                p {
+                    padding-top: 30px;
+                }
+            }
+
+            .learn-more-button {
+                border-radius: 6px;
+                box-shadow: 2px 2px 0px 1px #1E1E1E;
+                font-size: 16px;
+
+                img {
+                    width: 12px;
+                }
+            }
+        }
+    }
+}

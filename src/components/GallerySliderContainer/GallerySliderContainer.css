@@ -1,0 +1,164 @@
+.gallery-slider-container {
+    width: 100%;
+    padding: 200px 50px 50px 50px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    position: relative;
+
+    .slider-container {
+        width: 100%;
+        position: absolute;
+        left: 0;
+        top: -35%;
+        gap: 40px;
+
+        button {
+            width: 58px;
+            height: 58px;
+            border-radius: 8px;
+            padding: 14px;
+            background: #FFFFFF;
+            border: 2px solid #333333;
+            position: absolute;
+            bottom: -0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cards-wrapper {
+
+
+            margin: 0 50px;
+            max-width: 100%;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 50px;
+
+            img {
+                width: 100%;
+
+            }
+        }
+
+        .left-arrow {
+            right: 130px;
+        }
+
+        .right-arrow {
+            rotate: 180deg;
+            right: 50px;
+        }
+    }
+
+    h3 {
+        font-family: Raleway;
+        font-weight: 700;
+        font-size: 34px;
+        color: #1A1A1A;
+        margin-bottom: 30px;
+    }
+
+    p {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 150%;
+        color: #4C4C4D;
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .gallery-slider-container {
+        width: 100%;
+        padding: 180px 40px 40px 40px;
+        box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+        .slider-container {
+            left: 0;
+            top: -20%;
+            gap: 40px;
+
+            button {
+                width: 48px;
+                height: 48px;
+                border-radius: 6px;
+                padding: 12px;
+            }
+
+            .cards-wrapper {
+                margin: 0 40px;
+                gap: 40px;
+            }
+
+            .left-arrow {
+                right: 100px;
+                left: unset;
+            }
+
+            .right-arrow {
+                right: 40px;
+            }
+        }
+
+        h3 {
+            font-size: 34px;
+        }
+
+    }
+}
+
+@media screen and (max-width:992px) {
+    .gallery-slider-container {
+        padding: 200px 30px 30px 30px;
+
+        .slider-container {
+            left: 0;
+            top: -150px;
+            gap: 30px;
+
+            button {
+                width: 48px;
+                height: 48px;
+                border-radius: 6px;
+                padding: 12px;
+                bottom: 50px;
+            }
+
+            .cards-wrapper {
+                grid-template-columns: repeat(1, 1fr);
+                height: 300px;
+                overflow: hidden;
+                margin: 0 30px;
+                gap: 125px;
+
+                img {
+                    width: 298px;
+                    
+                }
+            }
+
+            .left-arrow {
+                left: 30%;
+                right: unset;
+            }
+
+            .right-arrow {
+                left: unset;
+                right: 30%;
+
+            }
+        }
+
+        h3 {
+            font-size: 28px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            text-align: center;
+
+        }
+
+    }
+}

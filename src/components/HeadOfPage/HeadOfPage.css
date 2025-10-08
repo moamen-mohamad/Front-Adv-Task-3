@@ -1,0 +1,209 @@
+.head-of-page-container {
+    max-width: 1820px;
+    margin: 60px auto 200px auto;
+
+    .head-of-page {
+        margin: 0 50px 0 50px;
+        padding: 150px 120px;
+        background: #FFFFFF;
+        border: 2px solid #262626;
+        border-radius: 12px;
+        box-shadow: 8px 8px 0px 1px #1E1E1E;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        position: relative;
+
+        .head {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 14px;
+
+            span {
+                padding: 10px 20px;
+                border: 2px solid #262626;
+                border-radius: 8px;
+                background: #FFFFFF;
+                font-weight: 500;
+                font-size: 18px;
+            }
+
+            h2 {
+                font-family: Raleway;
+                font-weight: 700;
+                font-size: 48px;
+                line-height: 130%;
+                color: #1A1A1A;
+            }
+        }
+
+        .contant {
+            width: 50%;
+
+            p {
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 150%;
+                color: #333333;
+            }
+
+        }
+
+        .squares-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            .row {
+                display: flex;
+
+                .square-container {
+                    width: 50px;
+                    height: 50px;
+                    position: relative;
+                    overflow: hidden;
+
+                    .black-square {
+                        width: 25px;
+                        height: 25px;
+                        background: #262626;
+                        position: absolute;
+                        top: 0;
+                        right: 0;
+                        z-index: 1;
+                    }
+
+                    .rectangle {
+                        width: 90px;
+                        height: 36px;
+                        background: #FFBE99;
+                        position: absolute;
+                        top: 2px;
+                        right: -25px;
+                        rotate: -45deg;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .head-of-page-container {
+        margin: 40px auto 150px auto;
+
+        .head-of-page {
+            margin: 0 80px;
+            padding: 100px 80px;
+            border-radius: 10px;
+            box-shadow: 6px 6px 0px 1px #1E1E1E;
+
+            .head {
+                gap: 10px;
+
+                span {
+                    padding: 8px 16px;
+                    border-radius: 6px;
+                    font-size: 16px;
+                }
+
+                h2 {
+                    font-size: 38px;
+                }
+            }
+
+            .contant {
+
+                p {
+                    font-size: 16px;
+                }
+
+            }
+
+            .squares-container {
+                .row {
+                    .square-container {
+                        width: 35px;
+                        height: 35px;
+
+                        .black-square {
+                            width: 17px;
+                            height: 17px;
+                        }
+
+                        .rectangle {
+                            width: 72px;
+                            height: 25px;
+                            right: -21px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+    .head-of-page-container {
+        margin: 40px auto 80px auto;
+
+        .head-of-page {
+            margin: 0 16px;
+            padding: 50px 30px;
+            box-shadow: 6px 6px 0px 1px #1E1E1E;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .head {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                span {
+                    font-size: 14px;
+                }
+
+                h2 {
+                    font-size: 28px;
+                    text-align: center;
+                }
+            }
+
+            .contant {
+                width: 100%;
+
+                p {
+                    text-align: center;
+                }
+            }
+
+            .squares-container {
+
+                .row {
+                    .square-container {
+                        width: 25px;
+                        height: 25px;
+
+                        .black-square {
+                            width: 12.5px;
+                            height: 12.5px;
+                        }
+
+                        .rectangle {
+                            width: 40px;
+                            height: 18px;
+                            right: -9px;
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}

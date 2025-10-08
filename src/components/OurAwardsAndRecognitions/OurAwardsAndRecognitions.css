@@ -1,0 +1,53 @@
+.our-awards-and-recognitions {
+    position: relative;
+
+    .slider-container {
+
+        .general-card {
+            min-height: 400px;
+        }
+    }
+
+    span {
+        font-family: Raleway;
+        font-weight: 700;
+        font-size: 22px;
+        color: #1A1A1A;
+        position: absolute;
+        bottom: 8px;
+    }
+
+    .left-arrow {
+        position: absolute;
+        bottom: 0;
+        right: 78px;
+    }
+
+    .right-arrow {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .our-awards-and-recognitions {
+        .left-arrow {
+            left: unset;
+            right: 64px;
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+    span {
+        font-size: 18px;
+    }
+
+    .our-awards-and-recognitions {
+
+        .cards-wrapper {
+            height: 440px;
+        }
+    }
+}

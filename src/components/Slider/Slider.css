@@ -1,0 +1,90 @@
+.slider-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 88px;
+    position: relative;
+
+    button {
+        width: 58px;
+        height: 58px;
+        border-radius: 8px;
+        padding: 14px;
+        background: #FFFFFF;
+        border: 2px solid #333333;
+    }
+
+    .cards-wrapper {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+    }
+
+    .right-arrow {
+        rotate: 180deg;
+    }
+}
+
+@media screen and (max-width:1440px) {
+    .slider-container {
+        button {
+            width: 48px;
+            height: 48px;
+            padding: 14px;
+        }
+
+        .cards-wrapper {
+            gap: 50px;
+        }
+
+        .left-arrow {
+            left: 111px;
+        }
+
+        .right-arrow {
+            right: 111px;
+        }
+    }
+
+}
+
+
+@media screen and (max-width:992px) {
+    .slider-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        button {
+            position: absolute;
+            bottom: 0px;
+            border-radius: 8px;
+            padding: 14px;
+            background: #FFFFFF;
+            border: 2px solid #333333;
+        }
+
+        .cards-wrapper {
+            width: max-content;
+            height: 355px;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 50px;
+            overflow: hidden;
+        }
+
+        .left-arrow {
+            left: 111px;
+        }
+
+        .right-arrow {
+            right: 111px;
+        }
+
+        .general-card {
+            margin-top: 28px;
+        }
+    }
+
+
+}

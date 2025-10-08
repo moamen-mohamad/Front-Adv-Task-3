@@ -1,0 +1,92 @@
+.general-card {
+    max-width: 100%;
+    min-height: 306px;
+    margin-bottom: 50px;
+    padding: 80px 50px 50px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    position: relative;
+
+    img {
+        width: 74px;
+        height: 74px;
+        border-radius: 12px;
+        padding: 20px;
+        background: #FFDECC;
+        border: 2px solid #262626;
+        position: absolute;
+        left: 30px;
+        top: -37px;
+    }
+
+    h4 {
+        font-family: Raleway;
+        font-weight: 700;
+        font-size: 28px;
+        color: #1A1A1A;
+    }
+
+    p {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 150%;
+        color: #4C4C4D;
+    }
+}
+
+@media screen and (max-width:1440px) {
+
+
+    .general-card {
+        max-width: 400px;
+        min-height: 271px;
+        margin-bottom: 40px;
+        padding: 60px 40px 40px 40px;
+        gap: 16px;
+        border-radius: 10px;
+        box-shadow: 4px 4px 0px 2px #1E1E1E;
+
+        img {
+            width: 56px;
+            height: 56px;
+            padding: 16px;
+            border-radius: 8px;
+            left: 24px;
+            top: -28px;
+        }
+
+        h4 {
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+    }
+}
+
+@media screen and (max-width:992px) {
+
+    .general-card {
+        max-width: 100%;
+        min-height: 249px;
+        padding: 50px 40px 30px 30px;
+        box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+        img {
+            width: 56px;
+            height: 56px;
+            border-radius: 8px;
+            top: -28px;
+        }
+
+        h4 {
+            font-size: 22px;
+        }
+    }
+}
