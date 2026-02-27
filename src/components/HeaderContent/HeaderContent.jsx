@@ -1,4 +1,4 @@
-import Navbar from "../NavBar/NavBar";
+/* fix fro deploay*/import Navbar from "../Navbar/Navbar";
 import TopBanner from "../TopBanner/TopBanner";
 import "./HeaderContent.css";
 
